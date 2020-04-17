@@ -1,1 +1,1 @@
-[How to build?]()
+[How to build?](https://github.com/jefyt/memtier_benchmark-windows/wiki/How-to-build%3F)
