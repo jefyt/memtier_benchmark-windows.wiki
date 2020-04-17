@@ -2,7 +2,7 @@
 
 [Mingw-w64](http://mingw-w64.org/)
 
-* GitHub Releases use [tdm-gcc](https://jmeubank.github.io/tdm-gcc/).
+* GitHub [releases](https://github.com/jefyt/memtier_benchmark-windows/releases) use [tdm-gcc](https://jmeubank.github.io/tdm-gcc/).
 
 ## IDE
 
