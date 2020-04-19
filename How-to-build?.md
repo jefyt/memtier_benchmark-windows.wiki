@@ -2,11 +2,12 @@
 
 [Mingw-w64](http://mingw-w64.org/)
 
-* GitHub [releases](https://github.com/jefyt/memtier_benchmark-windows/releases) use [tdm-gcc](https://jmeubank.github.io/tdm-gcc/).
+* See [tdm-gcc](https://jmeubank.github.io/tdm-gcc/) for Windows binaries
 
-## IDE
+## Build Requirements
 
-[Code::Blocks](http://www.codeblocks.org/)
+* [Code::Blocks](http://www.codeblocks.org/) (Windows IDE build)
+* [Debian](https://www.debian.org/)/[Ubuntu](https://ubuntu.com/) (Command line/CI cross-build)
 
 ## Build Dependencies (Static Libraries)
 
@@ -30,7 +31,7 @@
   </tr>
 </table>
 
-## Steps
+## [Code::Blocks](http://www.codeblocks.org/) IDE Build Steps
 
 * Build [libevent](https://libevent.org/)'s static library or download pre-built
 * Build [OpenSSL](https://www.openssl.org/)'s static library or download pre-built
@@ -60,3 +61,17 @@
 
 * Open **mingw/memtier_benchmark.cbp** project from **Code::Blocks IDE**
 * Build and/or debug using the IDE. **Build targets**: _**Debug32**_, _**Release32**_, _**Debug64**_, _**Release64**_
+
+## Command-line Cross-build Steps
+* _**sudo dpkg --add-architecture i386**_
+* _**sudo apt-get -qq update**_
+* _**sudo apt-get -qq install curl git gpg autoconf libtool make automake xz-utils gcc-mingw-w64 g++-mingw-w64**_
+* _**cd ./mingw**_
+* _**./build.sh**_
+
+**NOTE**: Pre-built dependencies are automatically downloaded.
+
+## CI Cross-build Steps
+* _**sh -c ./mingw/ci-debian.sh**_
+
+**NOTE**: Pre-built dependencies are automatically downloaded.
