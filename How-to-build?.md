@@ -1,13 +1,8 @@
-## Compiler Package
-
-[Mingw-w64](http://mingw-w64.org/)
-
-* See [tdm-gcc](https://jmeubank.github.io/tdm-gcc/) for Windows binaries
-
 ## Build Requirements
 
 * [Code::Blocks](http://www.codeblocks.org/) (Windows IDE build)
 * [Debian](https://www.debian.org/)/[Ubuntu](https://ubuntu.com/) (Command line/CI cross-build)
+* [Mingw-w64](http://mingw-w64.org/) (See [tdm-gcc](https://jmeubank.github.io/tdm-gcc/) for Windows binaries)
 
 ## Build Dependencies (Static Libraries)
 
